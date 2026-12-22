@@ -31,6 +31,9 @@
 
 &soft_off { hold-time-ms = <2000>; };
 
+// VCOM inversion at the Sharp datasheet rate (60 Hz): the nice_view shield default of 33 ms flickers visibly
+&nice_view { serial-vcom-interval = <17>; };
+
 / {
     scroll_encoder: scroll_encoder {
         compatible = "zmk,behavior-sensor-rotate";
