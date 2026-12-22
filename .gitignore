@@ -3,4 +3,5 @@ zmk/
 modules/
 tools/
 .west/
+.omo
 .zmk/
